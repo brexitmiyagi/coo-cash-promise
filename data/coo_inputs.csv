@@ -1,0 +1,18 @@
+item,value,source
+price_usd_27nov2026,62.28,Seeking Alpha COO quote page (close 27 Nov 2026)
+shares_outstanding_m_3sep2026,190.2,Q3 FY2026 10-Q cover (EntityCommonStockSharesOutstanding)
+cash_usd_m_31jul2026,154.7,Q3 FY2026 10-Q balance sheet
+short_term_debt_usd_m_31jul2026,628.1,Q3 FY2026 10-Q balance sheet
+long_term_debt_usd_m_31jul2026,1914.5,Q3 FY2026 10-Q balance sheet
+ivf_settlement_paid_aug2026_usd_m,306.8,Q3 FY2026 10-Q Note 9
+ivf_settlement_paid_by_insurance_usd_m,43.8,Q3 FY2026 10-Q Note 9
+finished_goods_usd_m_31oct2025,633.0,Q3 FY2026 10-Q Note 2
+finished_goods_usd_m_31jul2026,705.2,Q3 FY2026 10-Q Note 2
+inventories_usd_m_31oct2022,628.7,SEC XBRL InventoryNet
+inventories_usd_m_31jul2026,911.5,Q3 FY2026 10-Q balance sheet
+q3_buyback_avg_price_usd,69.16,Q3 FY2026 release
+buyback_authorisation_left_usd_m,1500,Q3 FY2026 release (approximately)
+fy26_eps_guide_low,4.51,Q3 FY2026 release
+fy26_eps_guide_high,4.55,Q3 FY2026 release
+fy26_9m_diluted_shares_m,195.2,SEC XBRL WeightedAverageNumberOfDilutedSharesOutstanding 9M FY2026
+fcf_objective_fy26_28_usd_m,2200,Q4 FY2025 release ("more than $2.2 billion")

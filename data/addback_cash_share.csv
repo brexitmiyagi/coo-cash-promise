@@ -1,0 +1,7 @@
+item,value,source
+fy2025_addbacks_ex_amortization,173.7,Q4 FY2025 release
+fy2025_noncash_long_lived_writeoffs_exit,26.7,Q4 FY2025 release note (2)
+fy2025_noncash_inventory_writeoffs_exit,22.1,Q4 FY2025 release note (2)
+q4_fy2025_noncash_inventory_writeoff_optimization,10.4,Q4 FY2025 release note (4)
+nine_month_fy2026_addbacks_ex_litigation,32.5,addback_ledger.py
+eleven_year_average_addbacks,107.7,addback_ledger.py

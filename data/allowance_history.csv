@@ -1,0 +1,9 @@
+date,allowance,receivables_net,source
+2021-10-31,9.2,515.3,FY2022 10-K balance sheet
+2022-10-31,20.7,557.8,FY2022 10-K balance sheet (Generate Life Sciences acquired 17 Dec 2021)
+2023-10-31,31.3,609.7,FY2024 10-K balance sheet
+2024-10-31,43.5,717.0,FY2025 10-K balance sheet
+2025-10-31,51.9,829.0,FY2025 10-K balance sheet
+2026-01-31,58.7,807.1,Q1 FY2026 10-Q
+2026-04-30,69.1,809.2,Q2 FY2026 10-Q
+2026-07-31,76.1,788.9,Q3 FY2026 10-Q

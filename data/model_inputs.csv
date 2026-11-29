@@ -1,0 +1,26 @@
+item,value,source_or_note
+cvi_9m_fy26_sales,2135.6,Q3 FY2026 10-Q segment note
+cvi_q4_guide_low,692,Q3 FY2026 release
+cvi_q4_guide_high,706,Q3 FY2026 release
+total_q4_guide_low,1057,Q3 FY2026 release
+total_q4_guide_high,1080,Q3 FY2026 release
+q4_eps_guide_low,1.05,Q3 FY2026 release
+q4_eps_guide_high,1.09,Q3 FY2026 release
+nongaap_gross_profit_9m_fy26,2144.9,Q3 FY2026 release reconciliation
+nongaap_operating_income_9m_fy26,853.3,Q3 FY2026 release reconciliation
+nongaap_net_income_9m_fy26,675.9,Q3 FY2026 release reconciliation
+net_sales_9m_fy26,3171.8,Q3 FY2026 release
+q3_nongaap_interest,21.5,Q3 FY2026 release
+q2_nongaap_interest,20.9,Q2 FY2026 release
+q3_diluted_shares_m,193.4,Q3 FY2026 release reconciliation
+depreciation_9m_fy26,143.0,SEC XBRL Depreciation 9M FY2026
+capex_9m_fy26,257.3,Q3 FY2026 10-Q cash flow
+share_based_comp_fy25,70.5,FY2025 10-K cash flow
+fcf_9m_fy26,528.1,Q1-Q3 FY2026 releases
+inventory_change_9m_fy26,65.5,10-Q balance sheets (846.0 to 911.5)
+receivables_net_change_9m_fy26,-40.1,10-Q balance sheets (829.0 to 788.9)
+cvi_depreciation_fy25,153.2,FY2025 10-K segment note
+cvi_cost_of_sales_fy25,932.6,FY2025 10-K segment note
+tariffs_fy26_guide_june,22,Q2 FY2026 call (CFO): approximately $22 million this fiscal year
+tariffs_fy26_guide_march,24,Q1 FY2026 call (CFO): approximately $24 million
+nongaap_eps_9m_fy26,3.46,Q3 FY2026 release reconciliation

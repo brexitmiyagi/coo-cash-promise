@@ -1,0 +1,11 @@
+item,value,source
+fy2026_eps,4.53,Seeking Alpha COO earnings estimates (30 Nov 2026)
+fy2027_eps,4.69,Seeking Alpha COO earnings estimates (30 Nov 2026)
+fy2027_eps_low,4.55,Seeking Alpha
+fy2027_eps_high,4.88,Seeking Alpha
+fy2026_revenue_usd_m,4240,Seeking Alpha (4.24B)
+fy2027_revenue_usd_m,4410,Seeking Alpha (4.41B)
+fq4_2026_eps,1.07,Seeking Alpha quarterly
+fq4_2026_revenue_usd_m,1070,Seeking Alpha quarterly (1.07B)
+analysts,17,Seeking Alpha sell-side ratings (90 days)
+avg_price_target,65.80,Seeking Alpha sell-side ratings

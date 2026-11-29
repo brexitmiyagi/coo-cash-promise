@@ -1,0 +1,4 @@
+currency,usd_value_30apr2026,usd_value_31jul2026,source
+GBP,1.3580,1.3470,FRED DEXUSUK (USD per GBP)
+EUR,1.1729,1.1519,FRED DEXUSEU (USD per EUR)
+HUF,311.78,317.15,ECB reference rates EUR/HUF and EUR/USD (HUF per USD = 364.85/1.1702 and 364.25/1.1485)

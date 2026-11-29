@@ -1,0 +1,11 @@
+quarter,net_sales,cost_of_sales_gaap,non_gaap_cost_adjustment,inventory_end,prior_year_cost_adjustment,source
+FY2018Q4,,,,468.8,,SEC XBRL
+FY2019Q1,628.1,209.6,,486.2,,SEC XBRL
+FY2019Q2,654.3,221.7,,493.1,,SEC XBRL
+FY2019Q3,679.4,228.7,,502.1,,SEC XBRL
+FY2019Q4,691.6,236.6,,506.9,,SEC XBRL
+FY2020Q1,646.2,219.7,8.4,526.5,,SEC XBRL; Q1 FY2021 release (prior-year column)
+FY2020Q2,524.9,201.4,22.1,568.2,7.6,Q2 FY2020 release reconciliation
+FY2020Q3,578.2,217.4,22.4,594.9,6.6,Q3 FY2020 release reconciliation
+FY2020Q4,681.6,257.6,37.2,570.4,8.6,Q4 FY2020 release reconciliation
+FY2021Q1,680.5,229.8,10.8,570.5,8.4,Q1 FY2021 release reconciliation

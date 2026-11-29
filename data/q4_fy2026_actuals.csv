@@ -1,0 +1,11 @@
+item,value,source
+q4_revenue,,Q4 FY2026 release
+q4_eps,,Q4 FY2026 release
+fy27_revenue,,FY2027 guide midpoint
+fy27_eps,,FY2027 guide midpoint
+fy27_fcf,,FY2027 free cash flow guide midpoint (if given)
+fy27_capex,,FY2027 capex guide (if given)
+fy27_capex_pct_revenue,,capex guide / revenue guide x 100
+cvi_fy27_organic,,CooperVision FY2027 organic growth guide midpoint
+q4_addbacks_ex_amortization,,Q4 reconciliation total less amortization
+fy26_year_end_inventory,,10-K or release balance sheet

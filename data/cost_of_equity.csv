@@ -1,0 +1,4 @@
+item,value,source
+us_10y_treasury_25nov2026,0.0485,FRED DGS10
+implied_erp_1nov2026,0.0379,Damodaran implied ERP by month (ERPbymonth.xlsx)
+coo_24m_beta,0.55,Seeking Alpha COO risk tab

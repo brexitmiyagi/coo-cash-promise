@@ -1,0 +1,10 @@
+period,segment,net_sales,operating_income,amortization,depreciation,source
+FY2025,CooperVision,2743.8,729.6,21.0,153.2,FY2025 10-K segment note
+FY2025,CooperSurgical,1348.6,43.4,178.2,25.0,FY2025 10-K segment note
+FY2025,Corporate,0,-90.1,0,0,FY2025 10-K segment note
+9M FY2025,CooperVision,2034.1,572.9,15.0,111.4,Q3 FY2026 10-Q segment note (prior year)
+9M FY2025,CooperSurgical,993.2,39.7,134.4,18.7,Q3 FY2026 10-Q segment note (prior year)
+9M FY2025,Corporate,0,-70.1,0,0,Q3 FY2026 10-Q segment note (prior year)
+9M FY2026,CooperVision,2135.6,631.3,12.5,123.3,Q3 FY2026 10-Q segment note
+9M FY2026,CooperSurgical,1036.2,-157.1,130.1,19.7,Q3 FY2026 10-Q segment note
+9M FY2026,Corporate,0,-70.4,0,0,Q3 FY2026 10-Q segment note

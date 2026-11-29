@@ -1,0 +1,5 @@
+date,land,buildings,machinery,construction_in_progress,gross_ppe,source
+2021-10-31,20.3,388.0,1863.6,383.8,2655.7,FY2022 10-K PP&E note
+2022-10-31,18.7,415.6,1973.6,393.0,2800.9,FY2022 10-K PP&E note
+2024-10-31,25.2,557.3,2441.7,532.8,3557.0,FY2025 10-K PP&E note
+2025-10-31,26.7,582.9,2684.9,611.8,3906.3,FY2025 10-K PP&E note (useful lives generally 3 to 15 years; buildings 30 to 40)

@@ -1,0 +1,5 @@
+period,non_gaap_net_income,depreciation,share_based_comp,capex,inventory_change_cf,receivables_change_cf,free_cash_flow,source
+FY2023,637.9,181.5,62.1,392.5,-105.4,-60.2,215.0,FY2025 10-K cash flow statement; non-GAAP NI from releases
+FY2024,739.5,173.9,75.1,421.2,-59.3,-117.1,288.1,FY2025 10-K cash flow statement; non-GAAP NI from releases
+FY2025,826.0,178.2,70.5,362.4,-46.0,-120.3,433.7,FY2025 10-K cash flow statement; non-GAAP NI from releases
+9M FY2026,675.9,143.0,52.9,257.3,-65.5,40.1,528.1,Q3 FY2026 10-Q and release; SBC is three quarters of FY2025 (10-Q gives no split); inventory and receivables are balance sheet changes

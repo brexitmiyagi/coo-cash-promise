@@ -1,0 +1,7 @@
+quarter,depreciation,capex,source
+FY2025Q1,41.4,89.4,SEC XBRL (10-Q)
+FY2025Q2,43.0,78.1,SEC XBRL (10-Q; capex 167.5 six months less 89.4)
+FY2025Q3,45.7,96.9,SEC XBRL (10-Q; capex 264.4 nine months less 167.5)
+FY2026Q1,47.6,102.2,SEC XBRL (10-Q)
+FY2026Q2,47.8,86.4,SEC XBRL (10-Q; capex 188.6 six months less 102.2)
+FY2026Q3,47.6,68.7,SEC XBRL (10-Q; capex 257.3 nine months less 188.6)

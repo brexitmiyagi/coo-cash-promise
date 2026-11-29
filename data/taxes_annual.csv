@@ -1,0 +1,8 @@
+fiscal_year,cash_taxes_paid,current_tax_expense,deferred_tax_expense,source
+2019,39.2,26.6,-15.9,SEC XBRL IncomeTaxesPaid / CurrentIncomeTaxExpenseBenefit / DeferredIncomeTaxExpenseBenefit
+2020,51.1,29.0,-0.9,SEC XBRL
+2021,63.2,49.0,-2502.2,SEC XBRL (deferred includes the ~$2.0bn UK IP transfer asset)
+2022,66.6,35.7,53.9,SEC XBRL
+2023,67.8,74.0,44.7,SEC XBRL
+2024,78.4,71.1,118.9,SEC XBRL
+2025,100.0,56.4,135.2,SEC XBRL
