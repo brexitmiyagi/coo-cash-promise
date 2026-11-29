@@ -1,0 +1,10 @@
+year  CVI sales  CVI capex  CVI depreciation  capex %% CVI sales  gross plant / company revenue
+2019                                                   0.827
+2020    1843.0     260.3     138.2         14.1%            1.018
+2021    2152.0     190.0     148.3          8.8%            0.909
+2022    2243.3     223.0     144.5          9.9%            0.847
+2023    2423.7     364.4     156.9         15.0%            0.886
+2024    2609.4     388.6     151.8         14.9%            0.913
+2025    2743.8     322.9     153.2         11.8%            0.955
+CVI capex above depreciation FY2023-25: 614.0
+CVI sales FY2022 to FY2025: +500.5 (22.3%)

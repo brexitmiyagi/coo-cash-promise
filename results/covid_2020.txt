@@ -1,0 +1,7 @@
+quarter    sales y/y  production y/y  inventory change  cost items taken out of non-GAAP (prior year)
+FY2020Q1      2.9%          5.4%           19.6                8.4 (n/a)
+FY2020Q2    -19.8%          6.3%           41.7               22.1 (7.6)
+FY2020Q3    -14.9%          2.7%           26.7               22.4 (6.6)
+FY2020Q4     -1.4%         -3.4%          -24.5               37.2 (8.6)
+FY2021Q1      5.3%         -3.9%            0.1               10.8 (8.4)
+Cost-of-sales items above the prior-year run rate, Q2-Q4 FY2020: 58.9

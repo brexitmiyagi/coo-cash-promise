@@ -1,0 +1,29 @@
+quarter   sales  cost   inv chg  production  prod/cost  non-GAAP GM  sales y/y  prod y/y
+FY2022Q1   787.2  268.8     2.5      271.3     1.009      66.90%                    
+FY2022Q2   829.8  297.2    15.7      312.9     1.053      66.67%                    
+FY2022Q3   843.4  291.3    17.8      309.1     1.061      66.08%                    
+FY2022Q4   848.1  311.5     7.1      318.6     1.023      64.97%                    
+FY2023Q1   858.5  300.0    30.4      330.4     1.101      65.72%      9.1%     21.8%
+FY2023Q2   877.4  294.5    39.9      334.4     1.135      67.11%      5.7%      6.9%
+FY2023Q3   930.2  320.2    24.6      344.8     1.077      66.14%     10.3%     11.5%
+FY2023Q4   927.1  320.6    12.0      332.6     1.037      66.70%      9.3%      4.4%
+FY2024Q1   931.6  307.8    11.9      319.7     1.039      67.34%      8.5%     -3.2%
+FY2024Q2   942.6  311.4    27.9      339.3     1.090      67.30%      7.4%      1.5%
+FY2024Q3  1002.8  339.8     3.9      343.7     1.011      66.58%      7.8%     -0.3%
+FY2024Q4  1018.4  340.7    23.4      364.1     1.069      66.93%      9.8%      9.5%
+FY2025Q1   964.7  304.5    40.2      344.7     1.132      68.66%      3.6%      7.8%
+FY2025Q2  1002.3  323.2    37.4      360.6     1.116      68.04%      6.3%      6.3%
+FY2025Q3  1060.3  368.3     0.7      369.0     1.002      67.28%      5.7%      7.4%
+FY2025Q4  1065.2  414.3   -35.0      379.3     0.916      66.16%      4.6%      4.2%
+FY2026Q1  1024.1  328.9    30.4      359.3     1.092      68.13%      6.2%      4.2%
+FY2026Q2  1081.5  346.1    20.0      366.1     1.058      68.06%      7.9%      1.5%
+FY2026Q3  1066.2  354.3    15.1      369.4     1.043      66.69%      0.6%      0.1%
+
+FY2026 so far: production growth y/y by quarter 4.2%, 1.5%, 0.1%
+FY2026 so far: production minus cost of sales by quarter 30.4, 20.0, 15.1
+FY2026 nine months: production 1094.8, cost of sales 1029.3, gap 65.5
+
+lag 0 quarters: n=15, correlation of production growth with gross margin change -0.38
+lag 1 quarters: n=14, correlation of production growth with gross margin change 0.29
+lag 2 quarters: n=13, correlation of production growth with gross margin change -0.00
+lag 3 quarters: n=12, correlation of production growth with gross margin change 0.27

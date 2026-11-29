@@ -1,0 +1,20 @@
+Cooper days of inventory on trailing non-GAAP cost of sales:
+  Oct 2022 205, Oct 2025 232, Jul 2026 240
+  Alcon 2026-06-30: 223 days
+  Bausch + Lomb 2026-09-30: 184 days
+
+Cash released going back to Oct 2025 days: 29.0, to Oct 2022 days: 133.0
+Fixed share of cost: floor 16.4% (CVI depreciation / CVI cost of sales), ceiling 35% (assumption)
+  per $100m released       margin cost $16.4m to $35.0m, 0.37 to 0.79 points of FY2027 revenue
+  back to Oct 2025 days    margin cost $4.8m to $10.1m, 0.11 to 0.23 points of FY2027 revenue
+  back to Oct 2022 days    margin cost $21.8m to $46.5m, 0.50 to 1.06 points of FY2027 revenue
+
+Q3 currency moves against the dollar: GBP -0.8%, EUR -1.8%, HUF -1.7%
+Q3 reported inventory change 15.1. FX drag at most -16.0 (all stock in the weakest of these), so ex-FX build 15.1 to 31.1
+
+Tariffs: guide 24 (March) to 22 (June). At 240 days, at most 14.5 of tariff cost sits in inventory as a level
+
+FY2023 cash flow statement 105.4, balance sheet 106.9, difference +1.5
+FY2024 cash flow statement 59.3, balance sheet 67.1, difference +7.8
+FY2025 cash flow statement 46.0, balance sheet 43.3, difference -2.7
+Tariffs are 1.6% of trailing non-GAAP cost of sales and FY2026 depreciation growth another 0.9%, so cost per lens is rising something like 0.9% to 2.5% a year from these two alone

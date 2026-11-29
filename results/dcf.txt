@@ -1,0 +1,22 @@
+Cost of equity: risk-free 4.85% + beta x ERP 3.79%
+  raw 24-month beta 0.55   -> 6.93%
+  adjusted beta 0.70       -> 7.50%
+  market beta 1.00         -> 8.64%
+Base cost of equity 8.6% (range 7.5% to 9.5%)
+
+$ a share at 8.6%:
+                   FY2026 pace           halfway   11-year average
+low                    62.60             61.12             59.64
+base                   71.42             69.87             68.33
+high                   80.91             79.33             77.74
+Base (halfway add-backs) $69.87, +12.2% against Sell 3.6% / Buy 13.6%: Hold
+
+Base case across the cost of equity:
+  7.5%: FY2026 pace $87.20  halfway $85.32  11-year average $83.43
+  8.0%: FY2026 pace $79.25  halfway $77.53  11-year average $75.82
+  8.6%: FY2026 pace $71.42  halfway $69.87  11-year average $68.33
+  9.0%: FY2026 pace $67.00  halfway $65.55  11-year average $64.10
+  9.5%: FY2026 pace $62.19  halfway $60.85  11-year average $59.50
+
+FY2027 FCF without the release where it turns Sell: 724, Buy: 794
+FY2027 FCF without the release that today's price implies at base growth: 699

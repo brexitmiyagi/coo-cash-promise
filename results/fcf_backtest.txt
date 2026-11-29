@@ -1,0 +1,5 @@
+FY2023    reported FCF 215.0, explained 323.4, everything else -108.4 (yearly rate -108.4)
+FY2024    reported FCF 288.1, explained 390.9, everything else -102.8 (yearly rate -102.8)
+FY2025    reported FCF 433.7, explained 546.0, everything else -112.3 (yearly rate -112.3)
+9M FY2026 reported FCF 528.1, explained 589.1, everything else -61.0 (yearly rate -81.3)
+FY2026 by my bridge (capex 345, other -81, 9M working capital): 693, against 678 to 801 before the settlement

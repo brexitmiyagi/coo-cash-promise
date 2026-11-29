@@ -1,0 +1,23 @@
+year  cost of sales  opex  impairment  total  %% of non-GAAP operating income
+2015       70.3     56.1      0.0    126.4     30.5%
+2016       69.6     24.5      0.0     94.1     19.6%
+2017       23.0     30.1      0.0     53.1      9.6%
+2018       75.5     50.9     24.4    150.8     21.5%
+2019       28.2     30.2      0.0     58.4      8.0%
+2020       90.1     30.9      0.0    121.0     21.2%
+2021       29.4     86.4      0.0    115.8     15.1%
+2022       48.5     46.7      0.0     95.2     12.2%
+2023       28.7    102.8      0.0    131.5     15.5%
+2024       15.3     49.1      0.0     64.4      6.6%
+2025       80.4     93.3      0.0    173.7     16.5%
+FY2015-FY2025: total 1184.4, average 107.7 a year, lowest 53.1, highest 173.7, years with none: 0
+Average share of non-GAAP operating income: 16.0%
+Average add-back after tax per share on today's count: $0.45. FY2026 guide midpoint $4.53 becomes $4.08, P/E at $62.28 15.3x instead of 13.7x
+
+FY2023     acquisition_integration 57.3, exit_of_business 18.8, medical_device_regulations 17.9, business_optimization 18.7, litigation_and_legal 0.0, other 18.8, total 131.5
+FY2024     acquisition_integration 20.6, exit_of_business 4.0, medical_device_regulations 19.8, business_optimization 18.3, litigation_and_legal 0.0, other 1.7, total 64.4
+FY2025     acquisition_integration 43.2, exit_of_business 51.8, medical_device_regulations 21.9, business_optimization 50.9, litigation_and_legal 0.0, other 5.9, total 173.7
+Q4 FY2025  acquisition_integration 15.7, exit_of_business 24.6, medical_device_regulations 6.4, business_optimization 48.2, litigation_and_legal 0.0, other 2.9, total 97.8
+9M FY2026  acquisition_integration -1.4, exit_of_business 1.8, medical_device_regulations 9.5, business_optimization 4.1, litigation_and_legal 288.5, other 4.4, total 306.9
+9M FY2026 without the $274.4m litigation charge: 32.5
+Q4 FY2025 alone: 97.8

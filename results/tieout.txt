@@ -1,0 +1,2 @@
+all tie
+production series inputs tie
